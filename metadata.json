@@ -1,0 +1,8 @@
+{
+  "name": "Armx AI",
+  "description": "Armx AI — Always Ready to Help. Personal AI Agent workspace for streaming chat, modular tool execution, document intelligence, writing studio, task planning, and controlled AI memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
