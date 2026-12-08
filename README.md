@@ -1,903 +1,573 @@
-🚀 Armx AI
+# 🚀 Armx AI
 
 <h3 align="center">Your Ideas Deserve More Than Just an AI Chat.</h3>
 
 <p align="center">
-  An intelligent AI workspace designed to help you think deeper, create faster, solve problems, and turn ideas into meaningful work.
+  An AI-powered productivity workspace designed to help you think smarter, create faster, solve problems, and turn ideas into meaningful work.
 </p>
 
 <p align="center">
   <a href="https://armxai.vercel.app/">
-    <img src="https://img.shields.io/badge/🚀_EXPLORE_LIVE_DEMO-Visit_Armx_AI-7C5CFC?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/🚀_EXPLORE_ARMX_AI-Visit_Live_Application-7557F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Armx AI" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-AI%20Productivity%20Workspace-7C5CFC?style=flat-square" alt="Platform" />
-  <img src="https://img.shields.io/badge/Framework-Next.js-black?style=flat-square&logo=next.js" alt="Next.js" />
-  <img src="https://img.shields.io/badge/AI-Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Database-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Deployment-Vercel-black?style=flat-square&logo=vercel" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Platform-AI%20Productivity%20Workspace-7557F7?style=flat-square" alt="Platform" />
+  <img src="https://img.shields.io/badge/Frontend-React%2019-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Backend-Express-000000?style=flat-square&logo=express" alt="Express" />
+  <img src="https://img.shields.io/badge/AI-Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Deployment-Vercel-000000?style=flat-square&logo=vercel" alt="Vercel" />
 </p>
 
 <p align="center">
   <a href="https://armxai.vercel.app/">Live Application</a> •
-  <a href="https://github.com/Mohammadarman1357">GitHub</a> •
+  <a href="https://github.com/Mohammadarman1357">GitHub Profile</a> •
   <a href="https://armanwebportfolio.vercel.app/">Developer Portfolio</a>
 </p>
 
-📑 Table of Contents
+---
 
-🤔 Why Armx AI?
+## 📑 Table of Contents
 
-🌐 Live Application
+- [🤔 Why Armx AI?](#-why-armx-ai)
+- [🌐 Experience Armx AI](#-experience-armx-ai)
+- [🎯 Product Vision](#-product-vision)
+- [⚡ Core Capabilities](#-core-capabilities)
+- [👥 Who Is It For?](#-who-is-it-for)
+- [🔄 How It Works](#-how-it-works)
+- [🎨 Product Experience](#-product-experience)
+- [🛠️ Technology Stack](#️-technology-stack)
+- [🏗️ System Architecture](#️-system-architecture)
+- [🔐 Security & Engineering](#-security--engineering)
+- [💻 Getting Started](#-getting-started)
+- [☁️ Deployment](#️-deployment)
+- [🗺️ Roadmap](#️-roadmap)
+- [👨‍💻 About the Developer](#-about-the-developer)
+- [🤝 Connect](#-connect)
+- [⭐ Support the Project](#-support-the-project)
 
-🎯 Our Vision
+---
 
-🚀 What Can You Do with Armx AI?
+## 🤔 Why Armx AI?
 
-👥 Who Is It For?
+Artificial intelligence is changing how people work, learn, create, and solve problems.
 
-⚡ How It Works
+However, everyday workflows often involve switching between different applications for conversations, research, coding, writing, and productivity.
 
-🎨 Design Philosophy
+**Armx AI brings AI-powered assistance into a unified workspace.**
 
-🛠️ Technology Stack
+It is designed to go beyond a traditional chatbot by providing an environment where users can interact with AI, explore ideas, work through problems, and make progress on different kinds of tasks.
 
-🏗️ System Architecture
+Whether you're a developer building an application, a student learning something new, a professional preparing content, or an entrepreneur exploring an idea, Armx AI aims to make intelligent assistance more accessible and useful.
 
-🔐 Security & Privacy
+### 💡 The Idea Behind the Product
 
-💻 Getting Started
+| Everyday Challenge | Armx AI Approach |
+|---|---|
+| Repeating similar instructions | Reusable, task-oriented AI experiences |
+| Switching between AI tools | A unified AI workspace |
+| Spending time on repetitive writing | AI-assisted content creation |
+| Working through technical problems | Conversational coding assistance |
+| Exploring complex ideas | AI-powered brainstorming and explanations |
 
-☁️ Deployment
+> **One intelligent workspace. More possibilities. Less friction.**
 
-🗺️ Development Roadmap
+---
 
-👨‍💻 Meet the Developer
+## 🌐 Experience Armx AI
 
-🤝 Connect & Collaborate
-
-⭐ Support the Project
-
-🤔 Why Armx AI?
-
-AI has changed the way we think, create, research, and work. But everyday productivity often involves switching between different tools for writing, coding, learning, analyzing documents, and organizing tasks.
-
-Armx AI brings these experiences together in one intelligent workspace.
-
-It is an AI-powered productivity platform designed to help users move beyond simple conversations and accomplish meaningful work through an integrated AI experience.
-
-Whether you're a developer solving a technical challenge, a student exploring new concepts, a professional preparing content, or an entrepreneur developing an idea, Armx AI aims to make your workflow smarter and more efficient.
-
-💡 The Core Idea
-
-Traditional Workflow
-
-With Armx AI
-
-Switching between multiple AI tools
-
-One unified AI workspace
-
-Separate writing workflows
-
-Integrated AI writing assistance
-
-Manually exploring complex information
-
-AI-assisted analysis
-
-Disconnected productivity activities
-
-Organized AI-powered workflows
-
-Repeating common instructions
-
-Specialized AI experiences
-
-One intelligent workspace. Countless ways to create.
-
-🌐 Live Application
-
-Experience Armx AI directly through the live application.
+Explore the live application and experience the product.
 
 <p align="center">
   <a href="https://armxai.vercel.app/">
-    <img src="https://img.shields.io/badge/LAUNCH_ARMX_AI-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Armx AI" />
+    <img src="https://img.shields.io/badge/LAUNCH_APPLICATION-Explore_Armx_AI-7557F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Application" />
   </a>
 </p>
 
 <p align="center">
-  <strong>🌍 Production URL:</strong>
+  <strong>Live Product:</strong><br />
   <a href="https://armxai.vercel.app/">https://armxai.vercel.app/</a>
 </p>
 
-🎯 Our Vision
+---
 
-The vision behind Armx AI is to create a unified AI environment where users can think, build, learn, and work more efficiently.
+## 🎯 Product Vision
 
-Rather than relying on disconnected tools for different activities, Armx AI aims to make intelligent assistance available through a cohesive platform.
+The vision behind Armx AI is to create a flexible AI environment that supports different aspects of digital work.
 
-Our Principles
+Rather than treating AI as a simple question-and-answer interface, the platform is designed around the idea of **AI as a practical productivity companion**.
 
-🧠 Intelligence: Make AI assistance useful across different workflows.
+### Our Principles
 
-⚡ Productivity: Reduce repetitive work and simplify complex tasks.
+- 🧠 **Intelligence:** Make AI assistance useful across different workflows.
+- ⚡ **Productivity:** Reduce repetitive work and simplify complex tasks.
+- 🎯 **Simplicity:** Keep powerful capabilities easy to access.
+- 🎨 **Experience:** Build an intuitive and consistent interface.
+- 🔐 **Trust:** Prioritize responsible AI integration and user control.
+- 📈 **Extensibility:** Create a foundation for future capabilities.
 
-🌍 Accessibility: Make powerful AI capabilities easier to use.
+---
 
-🎨 Experience: Deliver a consistent and intuitive user experience.
+## ⚡ Core Capabilities
 
-🔒 Trust: Prioritize security, privacy, and user control.
+Armx AI is built around an extensible AI-powered application experience.
 
-📈 Scalability: Build a foundation that can evolve with new technologies.
+### 💬 01. Intelligent AI Conversations
 
-🚀 What Can You Do with Armx AI?
+A conversational interface for exploring ideas, asking questions, learning, brainstorming, and solving problems.
 
-Armx AI is designed around multiple interconnected AI-powered experiences.
+**Experience includes:**
 
-💬 1. Intelligent AI Chat
+- AI-powered conversations.
+- Streaming AI responses.
+- Conversation-oriented workflows.
+- Multiple AI model configurations.
+- Context-aware interactions.
+- Formatted responses and code presentation.
 
-A conversational AI workspace for everyday questions, brainstorming, problem-solving, learning, and technical assistance.
+### 🤖 02. AI Model Infrastructure
 
-Key capabilities:
+A configurable AI integration layer designed to connect the application with Google's Gemini models.
 
-AI-powered conversations.
+**Engineering capabilities include:**
 
-Streaming responses.
+- Server-side Gemini integration.
+- Centralized model configuration.
+- Model selection through application-level identifiers.
+- Configurable model behavior.
+- Streaming response handling.
+- A foundation for model fallback strategies where configured.
 
-Conversation history.
+### ✍️ 03. AI-Assisted Creation
 
-Context-aware interactions.
+Use conversational AI to explore and develop different kinds of content.
 
-Markdown response rendering.
+Potential workflows include:
 
-Formatted code blocks.
+- Professional writing.
+- Content brainstorming.
+- Technical explanations.
+- Idea development.
+- Text improvement.
+- Summarization.
+- Structured content generation.
 
-Message management.
+### 🧩 04. Extensible AI Workflows
 
-Response regeneration and retry where supported.
+The application is designed with an extensible approach so that additional AI-powered experiences can be introduced without treating every workflow as an entirely separate product.
 
-🤖 2. Specialized AI Agents
+### ⚡ 05. Responsive Application Experience
 
-Different tasks require different approaches. Specialized agents organize AI assistance around specific workflows.
+A modern application interface focused on usability, interaction, and a consistent experience across screen sizes.
 
-Agent
+---
 
-Designed For
+## 👥 Who Is It For?
 
-🧠 General Assistant
+Armx AI is designed for people who want to make AI useful in their everyday workflows.
 
-Everyday questions and assistance
+| Audience | Potential Use Cases |
+|---|---|
+| 👨‍💻 Developers | Coding assistance, technical explanations, debugging guidance |
+| 🎓 Students | Learning support, concept explanations, study assistance |
+| 💼 Professionals | Writing, brainstorming, everyday productivity |
+| ✍️ Content Creators | Content ideas, drafting, rewriting |
+| 🚀 Entrepreneurs | Idea development, business content, planning |
+| 🔬 Researchers | Topic exploration, information organization |
 
-🔎 Research Agent
+---
 
-Research and information analysis
+## 🔄 How It Works
 
-✍️ Writing Agent
+The core interaction follows a straightforward workflow.
 
-Professional and creative writing
-
-💻 Coding Agent
-
-Programming and technical guidance
-
-⚡ Productivity Agent
-
-Planning and task organization
-
-✍️ 3. AI Writing Studio
-
-Create, improve, and transform written content with AI assistance.
-
-Writing possibilities:
-
-Professional emails.
-
-Blog posts and articles.
-
-Social media content.
-
-Product descriptions.
-
-Business content.
-
-Rewriting and proofreading.
-
-Grammar improvement.
-
-Summarization.
-
-Translation.
-
-Tone and length adjustments.
-
-📄 4. Document Intelligence
-
-Make documents easier to understand and work with through AI-assisted document workflows.
-
-Designed capabilities:
-
-Document summarization.
-
-Document-based question answering.
-
-Information extraction.
-
-Content analysis.
-
-Structured data extraction.
-
-Document assistance.
-
-Supported formats and processing capabilities depend on the active implementation.
-
-⚡ 5. Productivity Workspace
-
-Organize your work and turn complex goals into manageable activities.
-
-Productivity possibilities:
-
-Task organization.
-
-Project breakdown.
-
-Planning assistance.
-
-Priority management.
-
-Study planning.
-
-Work planning.
-
-🧠 6. AI Memory
-
-A user-controlled memory experience designed to maintain useful context across interactions.
-
-The goal is to make future AI interactions more relevant while keeping memory management transparent and under user control.
-
-📊 7. Usage & Activity
-
-A centralized experience for understanding platform activity and available usage information.
-
-🛡️ 8. Administration
-
-A dedicated administrative environment designed for platform management.
-
-Potential administrative capabilities include:
-
-User management.
-
-Agent configuration.
-
-AI configuration.
-
-Platform settings.
-
-Usage analytics.
-
-Announcements.
-
-Audit logs.
-
-<details>
-<summary><strong>🔍 Explore the product modules</strong></summary>
-
-Module
-
-Primary Purpose
-
-AI Chat
-
-Conversational assistance
-
-AI Agents
-
-Specialized task workflows
-
-Writing Workspace
-
-Content creation and editing
-
-Document Intelligence
-
-Document understanding
-
-Task Planner
-
-Productivity and organization
-
-AI Memory
-
-User-controlled contextual memory
-
-Conversation History
-
-Access previous conversations
-
-Saved Items
-
-Keep useful content organized
-
-Usage & Activity
-
-Review platform activity
-
-Admin Dashboard
-
-Manage the platform
-
-</details>
-
-Feature availability depends on the current application implementation. Planned capabilities are not presented as completed functionality.
-
-👥 Who Is It For?
-
-Armx AI is designed to support people with different goals and workflows.
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>👨‍💻 Developers</h3>
-      Explore technical concepts, solve programming problems, understand code, and get development assistance.
-    </td>
-    <td width="50%">
-      <h3>🎓 Students</h3>
-      Understand difficult topics, summarize learning materials, explore ideas, and organize study activities.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>💼 Professionals</h3>
-      Improve productivity, prepare professional content, and simplify everyday work.
-    </td>
-    <td width="50%">
-      <h3>✍️ Content Creators</h3>
-      Brainstorm ideas, generate content, rewrite drafts, and explore creative possibilities.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🚀 Entrepreneurs</h3>
-      Explore business ideas, develop content, organize projects, and support decision-making.
-    </td>
-    <td width="50%">
-      <h3>🔬 Researchers</h3>
-      Organize information, analyze documents, and explore complex topics.
-    </td>
-  </tr>
-</table>
-
-⚡ How It Works
-
-Armx AI is designed to make AI-assisted workflows simple and intuitive.
-
-<p align="center">
-  <strong>01. START</strong>
-  <br />
-  Share your idea, question, or task.
-  <br /><br />
-  ↓
-  <br /><br />
-  <strong>02. CHOOSE</strong>
-  <br />
-  Use the appropriate AI experience or available agent.
-  <br /><br />
-  ↓
-  <br /><br />
-  <strong>03. CREATE</strong>
-  <br />
-  Generate, analyze, explore, and improve.
-  <br /><br />
-  ↓
-  <br /><br />
-  <strong>04. ORGANIZE</strong>
-  <br />
-  Continue your work and keep useful information accessible.
-</p>
-
-🎨 Design Philosophy
-
-Armx AI follows a modern, premium SaaS design direction inspired by the usability and workspace experience of contemporary AI products.
-
-Design Priorities
-
-🌑 Dark-first visual identity.
-
-🧭 Clear information architecture.
-
-✨ Minimal and distraction-free interfaces.
-
-📐 Consistent spacing and visual hierarchy.
-
-📱 Responsive layouts.
-
-🎬 Smooth and purposeful interactions.
-
-♿ Accessible interaction patterns.
-
-🧩 Reusable design components.
-
-⚡ Performance-focused UI implementation.
-
-The objective is to make powerful AI capabilities feel natural without introducing unnecessary complexity.
-
-🛠️ Technology Stack
-
-Armx AI is built using a modern JavaScript ecosystem.
-
-🎨 Frontend Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,js,tailwind" alt="Frontend Technologies" />
-</p>
-
-Technology
-
-Purpose
-
-Next.js
-
-Application framework
-
-React.js
-
-Component-based UI
-
-JavaScript / JSX
-
-Application development
-
-Tailwind CSS v4
-
-Utility-first styling
-
-HeroUI v3
-
-UI component system
-
-Gravity UI Icons
-
-Interface iconography
-
-Motion
-
-UI animations
-
-GSAP
-
-Advanced animations where needed
-
-⚙️ Backend & Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,mongodb,vercel" alt="Backend and Infrastructure" />
-</p>
-
-Technology
-
-Purpose
-
-Next.js App Router
-
-Application and server architecture
-
-MongoDB Atlas
-
-Database
-
-Better Auth
-
-Authentication
-
-Google Gemini API
-
-AI capabilities
-
-@google/genai
-
-Gemini SDK
-
-Zod
-
-Data validation
-
-Vercel
-
-Deployment and hosting
-
-🧰 Supporting Libraries
-
-React Hook Form — Form management.
-
-Sonner — Toast notifications.
-
-SweetAlert2 — Confirmation dialogs.
-
-Refer to package.json for the exact installed dependencies and versions.
-
-🏗️ System Architecture
-
-Armx AI follows a modular architecture intended to separate application interfaces, business logic, authentication, database operations, and AI integrations.
-
-📂 Conceptual Project Structure
-
-armx-ai/
-│
-├── src/
-│   ├── app/
-│   │   ├── (marketing)/
-│   │   ├── (auth)/
-│   │   ├── (dashboard)/
-│   │   ├── api/
-│   │   └── layout.jsx
-│   │
-│   ├── components/
-│   │   ├── ui/
-│   │   ├── layout/
-│   │   └── shared/
-│   │
-│   ├── features/
-│   │   ├── chat/
-│   │   ├── agents/
-│   │   ├── writing/
-│   │   ├── documents/
-│   │   └── productivity/
-│   │
-│   ├── services/
-│   ├── hooks/
-│   ├── contexts/
-│   ├── config/
-│   ├── constants/
-│   │
-│   └── lib/
-│       ├── ai/
-│       ├── auth/
-│       ├── db/
-│       └── utils/
-│
-├── public/
-├── package.json
-└── README.md
-
-This is an architectural overview, not a claim that the repository currently uses this exact directory structure.
-
-🧱 Engineering Principles
-
-Separation of concerns.
-
-Reusable components.
-
-Centralized configuration.
-
-Server-side AI communication.
-
-Secure authentication and authorization.
-
-Validated API inputs.
-
-Consistent error handling.
-
-Maintainable service boundaries.
-
-Scalable database access.
-
-Minimal unnecessary dependencies.
-
-🧠 AI Request Lifecycle
-
+```mermaid
 flowchart TD
-    A["User Input"] --> B["Armx AI Interface"]
-    B --> C["Authenticated API Request"]
-    C --> D["Server-Side Validation"]
-    D --> E["AI Service Layer"]
-    E --> F["Google Gemini API"]
+    A["User Starts a Task"] --> B["Armx AI Interface"]
+    B --> C["Backend API"]
+    C --> D["Request Processing"]
+    D --> E["AI Integration Layer"]
+    E --> F["Google Gemini"]
     F --> G["Response Processing"]
     G --> H["Streaming Response"]
-    H --> I["User Interface"]
-    I --> J["Conversation Persistence"]
+    H --> I["Application Interface"]
+    I --> J["User Continues Working"]
+```
 
-🔐 Security & Privacy
+### The Experience
 
-A useful AI platform must also be a responsible one.
+**01 — Start**
+
+Describe an idea, ask a question, or explain what you want to accomplish.
+
+**02 — Process**
+
+The application sends the request to its backend for processing.
+
+**03 — Generate**
+
+The backend communicates with the configured AI model and handles the response.
+
+**04 — Stream**
+
+The generated response is delivered progressively to the application.
+
+**05 — Continue**
+
+Use the result as a starting point for further exploration and work.
+
+---
+
+## 🎨 Product Experience
+
+Armx AI follows a modern SaaS design direction with an emphasis on clarity and usability.
+
+### Design Priorities
+
+- 🌑 Dark-first visual identity.
+- 🧭 Clear information architecture.
+- 📐 Consistent spacing and typography.
+- 🧩 Reusable interface components.
+- 📱 Responsive layouts.
+- 🎬 Purposeful animations and transitions.
+- ⚡ Efficient interaction patterns.
+- 👁️ Readable AI-generated content.
+
+The goal is simple:
+
+**Powerful AI capabilities should not require a complicated user experience.**
+
+---
+
+## 🛠️ Technology Stack
+
+Armx AI uses a JavaScript-based full-stack architecture.
+
+### 🎨 Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,js,tailwind" alt="Frontend technologies" />
+</p>
+
+| Technology | Responsibility |
+|---|---|
+| React 19 | Component-based user interface |
+| Vite | Frontend development and build tooling |
+| JavaScript / JSX | Application development |
+| Tailwind CSS v4 | Utility-first styling |
+| Motion | Interface animations |
+| Lucide | Icon system |
+
+### ⚙️ Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend technologies" />
+</p>
+
+| Technology | Responsibility |
+|---|---|
+| Node.js | JavaScript runtime |
+| Express.js | Backend application and API handling |
+| JavaScript | Server-side application logic |
+| SSE | Streaming AI responses |
+
+### 🧠 AI Integration
+
+<p>
+  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Google_GenAI_SDK-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google GenAI SDK" />
+</p>
+
+- Google Gemini API.
+- Official `@google/genai` SDK.
+- Server-side AI requests.
+- Configurable model registry.
+- Streaming response integration.
+
+### ☁️ Deployment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" />
+</p>
+
+- Vercel deployment.
+- Environment-based configuration.
+- Production build workflow.
+
+*For exact dependency versions and additional libraries, refer to the project's `package.json`.*
+
+---
+
+## 🏗️ System Architecture
+
+Armx AI uses a frontend-and-backend architecture.
+
+The frontend is responsible for the user experience, while the Express backend handles server-side application logic and AI communication.
+
+### 🧱 High-Level Architecture
+
+```text
+                  ARMX AI
+                     |
+          +----------+----------+
+          |                     |
+      FRONTEND               BACKEND
+          |                     |
+      React 19               Express.js
+          |                     |
+      Vite App              API Routes
+          |                     |
+      UI Components        Request Processing
+          |                     |
+      User Interaction    AI Integration Layer
+                                |
+                         @google/genai
+                                |
+                         Google Gemini
+                                |
+                         Response Stream
+                                |
+                         Frontend Interface
+```
+
+### 📂 Architectural Responsibilities
+
+| Layer | Responsibility |
+|---|---|
+| Frontend | User interface and interactions |
+| API Layer | Handles application requests |
+| Backend Services | Application and business logic |
+| AI Integration | Model configuration and communication |
+| Streaming Layer | Progressive AI response delivery |
+| Data Layer | Application data persistence, where configured |
+
+### 🔍 Engineering Approach
+
+- Separation of frontend and backend responsibilities.
+- Centralized AI model configuration.
+- Server-side AI communication.
+- Reusable interface components.
+- Streaming-first response handling.
+- Environment-based configuration.
+- Maintainable JavaScript modules.
+
+*The diagram represents the high-level architecture. It is not intended to describe every internal module or directory.*
+
+---
+
+## 🔐 Security & Engineering
+
+Security is an important part of building an AI-powered application.
 
 Armx AI's engineering priorities include:
 
-🔒 Server-side API key protection.
+- 🔑 Keeping private API keys on the server.
+- 🛡️ Validating incoming requests.
+- 🔒 Avoiding exposure of sensitive credentials.
+- ⚙️ Keeping AI provider communication server-side.
+- 🧩 Maintaining clear frontend and backend boundaries.
+- 📦 Managing configuration through environment variables.
 
-🛡️ Authentication and authorization.
+### Credential Protection
 
-👤 Backend role verification.
+Never commit private credentials to version control.
 
-📁 User-specific resource access.
+Sensitive values should not be exposed through:
 
-✅ Input validation.
+- Client-side JavaScript.
+- Public environment variables.
+- Browser storage.
+- GitHub repositories.
+- Unprotected application logs.
 
-🔑 Secure environment configuration.
+AI-generated information should also be reviewed before being used for important decisions.
 
-⚙️ Controlled AI tool execution.
+---
 
-📄 Responsible uploaded-content handling.
+## 💻 Getting Started
 
-🧾 Protection of sensitive user information.
+Want to explore Armx AI locally?
 
-🔑 Credential Protection
+Follow the steps below.
 
-Private credentials must never be exposed through:
-
-Client-side JavaScript.
-
-Public environment variables.
-
-Browser storage.
-
-GitHub repositories.
-
-Application logs.
-
-Never commit .env files or private API keys to version control.
-
-⚖️ Responsible AI
-
-AI-generated responses should be treated as assistance rather than guaranteed factual or professional advice. Users should verify important information before acting on it.
-
-💻 Getting Started
-
-Want to explore Armx AI locally or contribute to its development?
-
-Follow these steps.
-
-📋 Prerequisites
+### 📋 Prerequisites
 
 Make sure you have:
 
-Node.js installed.
+- Node.js installed.
+- npm installed.
+- Git installed.
+- A Google Gemini API key.
+- Any additional services required by the current project configuration.
 
-npm installed.
+### 1. Get the Source Code
 
-Git installed.
+Clone the repository using its actual GitHub repository URL:
 
-A MongoDB database.
+```bash
+git clone <YOUR_REPOSITORY_URL>
+```
 
-A Google Gemini API key.
+### 2. Navigate to the Project
 
-1️⃣ Clone the Repository
-
-git clone https://github.com/Mohammadarman1357/armx-ai.git
-
-2️⃣ Navigate to the Project
-
+```bash
 cd armx-ai
+```
 
-3️⃣ Install Dependencies
+### 3. Install Dependencies
 
+```bash
 npm install
+```
 
-4️⃣ Configure Environment Variables
+### 4. Configure Environment Variables
 
-Create a .env file in the project root.
+Create a `.env` file in the project root.
 
-Example configuration:
+At minimum, configure the Gemini API key using the variable name expected by the backend:
 
-# Application
-NEXT_PUBLIC_APP_URL=http://localhost:3000
-
-# Database
-MONGO_DB_URI=your_mongodb_connection_string
-AUTH_DB_URI=your_auth_database_name
-
-# Authentication
-BETTER_AUTH_URL=http://localhost:3000
-BETTER_AUTH_SECRET=your_secure_auth_secret
-
-# Google Gemini
+```env
 GEMINI_API_KEY=your_gemini_api_key
+```
 
-# Initial Administrator
-ADMIN_EMAIL=your_admin_email
-ADMIN_INITIAL_PASSWORD=your_secure_initial_password
+Add any additional database, authentication, or application configuration required by your local source code.
 
-Important: This is an illustrative example. Use the exact environment variable names expected by the existing source code. Do not add unused configuration variables.
+> **Important:** Check the existing environment configuration before adding variables. Use the exact names expected by the application. Never publish real API keys or credentials.
 
-5️⃣ Start the Development Server
+### 5. Start the Application
 
+```bash
 npm run dev
+```
 
-6️⃣ Open in Your Browser
+### 6. Build for Production
 
-http://localhost:3000
-
-🏭 Production Build
-
+```bash
 npm run build
-npm run start
+```
 
-☁️ Deployment
+*Run scripts from the project's `package.json`. If the backend uses a separate start command, follow the configured production start script.*
 
-Armx AI is deployed using Vercel.
+---
+
+## ☁️ Deployment
+
+Armx AI is available as a live web application.
 
 <p align="center">
   <a href="https://armxai.vercel.app/">
-    <img src="https://img.shields.io/badge/PRODUCTION-ARMX_AI-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Production Deployment" />
+    <img src="https://img.shields.io/badge/PRODUCTION-ARMX_AI-7557F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Armx AI Production" />
   </a>
 </p>
 
-Production URL: https://armxai.vercel.app/
+**Production URL:** [https://armxai.vercel.app/](https://armxai.vercel.app/)
 
-🚀 Deployment Workflow
+### 🚀 Deployment Workflow
 
-Push the project to GitHub.
+A typical deployment workflow includes:
 
-Import the repository into Vercel.
+1. Prepare the production build.
+2. Push the latest changes to the configured Git repository.
+3. Configure the production environment variables.
+4. Verify backend API routing.
+5. Verify AI provider connectivity.
+6. Deploy through Vercel.
+7. Test the deployed application.
 
-Configure the required environment variables.
+**Deployment note:** Frontend assets and backend API routes must both be correctly configured for the hosting environment. A successful frontend build alone does not guarantee that backend endpoints are working.
 
-Verify database connectivity.
+---
 
-Verify authentication configuration.
+## 🗺️ Roadmap
 
-Configure the Gemini API key.
+Armx AI is an evolving product with opportunities for continuous improvement.
 
-Deploy the application.
+The following areas represent potential development directions rather than a claim that every feature is already implemented.
 
-Test the production environment.
+- [ ] More specialized AI agents.
+- [ ] Expanded AI model configuration.
+- [ ] Advanced writing workflows.
+- [ ] Improved document intelligence.
+- [ ] More productivity-focused tools.
+- [ ] Enhanced conversation management.
+- [ ] Advanced personalization and memory controls.
+- [ ] Expanded analytics and usage insights.
+- [ ] Improved mobile experience.
+- [ ] Further performance and accessibility improvements.
 
-Keep production credentials in Vercel environment settings rather than committing them to the repository.
+---
 
-🗺️ Development Roadmap
-
-Armx AI is an evolving product. The following roadmap represents future development directions.
-
-Status
-
-Development Area
-
-✅
-
-Armx AI brand identity
-
-✅
-
-Core application foundation
-
-✅
-
-Gemini API integration
-
-✅
-
-Initial live deployment
-
-🔄
-
-Complete premium AI workspace experience
-
-📌
-
-Advanced AI agent customization
-
-📌
-
-Expanded document intelligence
-
-📌
-
-Enhanced AI writing workflows
-
-📌
-
-Advanced project and task management
-
-📌
-
-Improved AI memory controls
-
-📌
-
-Expanded usage analytics
-
-📌
-
-Further performance optimization
-
-📌
-
-Enhanced accessibility
-
-📌
-
-Additional AI-powered productivity workflows
-
-Roadmap status should be updated as features are actually implemented.
-
-👨‍💻 Meet the Developer
+## 👨‍💻 About the Developer
 
 <p align="center">
-  <strong>MOHAMMAD ARMAN</strong>
-  <br />
-  Full-Stack Developer | MERN Stack Specialist | Next.js & AI Integration Developer
+  <strong>MOHAMMAD ARMAN</strong><br />
+  Full-Stack Developer | MERN Stack Specialist | AI Integration Developer
 </p>
 
 <p align="center">
   <a href="https://armanwebportfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-Visit_Website-7C5CFC?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/🌐_PORTFOLIO-Visit_Website-7557F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/Mohammadarman1357">
-    <img src="https://img.shields.io/badge/GITHUB-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
-I'm Mohammad Arman, a Full-Stack Developer from Bangladesh passionate about building modern web applications, scalable SaaS platforms, and AI-powered digital experiences.
+I'm **Mohammad Arman**, a Full-Stack Developer from Bangladesh focused on building modern web applications, scalable SaaS platforms, and AI-powered digital products.
 
-💡 Areas of Expertise
+My development interests include:
 
-Full-Stack Web Development.
-
-React.js and Next.js.
-
-MERN Stack.
-
-JavaScript.
-
-Node.js and Express.js.
-
-MongoDB.
-
-Modern UI/UX Engineering.
-
-AI-Powered Application Development.
-
-SaaS Architecture and Integrations.
+- Full-Stack Web Development.
+- React.js and Next.js.
+- JavaScript and the MERN Stack.
+- Node.js and Express.js.
+- MongoDB.
+- Modern UI/UX Engineering.
+- AI Integrations.
+- SaaS Application Development.
 
 I am also a Junior Instructor at Gausul Azam Maizbhandari Polytechnic Institute (GAMPI) and pursuing a B.Sc. in Computer Science & Engineering at Dhaka University of Engineering & Technology (DUET).
 
-Armx AI is designed and developed by Mohammad Arman.
+**Armx AI is designed and developed by Mohammad Arman.**
 
-🤝 Connect & Collaborate
+---
+
+## 🤝 Connect & Collaborate
 
 Have an idea, suggestion, or potential collaboration?
 
-I'd love to connect with developers, creators, founders, and technology enthusiasts.
+I'm always interested in connecting with developers, founders, creators, and technology enthusiasts.
 
 <p align="center">
-  <a href="https://armanwebportfolio.vercel.app/">🌐 Portfolio</a>
-  •
-  <a href="https://github.com/Mohammadarman1357">💻 GitHub</a>
-  •
+  <a href="https://armanwebportfolio.vercel.app/">🌐 Portfolio</a> •
+  <a href="https://github.com/Mohammadarman1357">💻 GitHub</a> •
   <a href="https://armxai.vercel.app/">🚀 Armx AI</a>
 </p>
 
-⭐ Support the Project
+---
 
-If you find Armx AI interesting, here's how you can support its journey:
+## ⭐ Support the Project
 
-🚀 Explore the live application.
+If you find Armx AI interesting, you can support its journey:
 
-⭐ Star the repository.
-
-💬 Share feedback and suggestions.
-
-🐛 Report issues.
-
-💡 Suggest new features.
-
-🤝 Share the project with others.
+- 🚀 Explore the live application.
+- ⭐ Star the repository.
+- 💬 Share feedback and suggestions.
+- 🐛 Report issues.
+- 💡 Suggest improvements.
+- 🤝 Share the project with others.
 
 <p align="center">
   <a href="https://armxai.vercel.app/">
-    <img src="https://img.shields.io/badge/TRY_ARMX_AI-Explore_the_Product-7C5CFC?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Try Armx AI" />
+    <img src="https://img.shields.io/badge/TRY_ARMX_AI-Explore_the_Product-7557F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Try Armx AI" />
   </a>
   <a href="https://github.com/Mohammadarman1357">
-    <img src="https://img.shields.io/badge/⭐_STAR_THE_PROJECT-Support_Development-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Star Project" />
+    <img src="https://img.shields.io/badge/⭐_SUPPORT_THE_PROJECT-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Support the project" />
   </a>
 </p>
 
-📄 License
-
-Refer to the repository's LICENSE file for licensing terms.
-
-If no license file is present, no additional permission to redistribute, modify, or commercially use this source code should be assumed.
+---
 
 <p align="center">
   <h2 align="center">🚀 Armx AI</h2>
